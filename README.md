@@ -1,0 +1,2 @@
+# Projeto_desenvolvimento_mobile2
+entrega parcial
