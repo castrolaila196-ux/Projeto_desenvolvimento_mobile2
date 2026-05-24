@@ -1,2 +1,1 @@
-# Projeto_desenvolvimento_mobile2
-entrega parcial
+# Sistema_Projeto_Portifolio_Faculdade_parte_I
